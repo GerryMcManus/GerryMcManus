@@ -1,6 +1,6 @@
 <img align="right" width="210" src="./shepherd-mascot.png" alt="Shepherd mascot - a privacy-first technology companion" />
 
-# Hi, I'm Gerry McManus 👋
+# Hi, I'm Gerry McManus
 
 ### Building privacy-first AI, local LLM tools, and computer-vision systems.
 
