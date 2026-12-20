@@ -37,6 +37,15 @@
   </picture>
 </p>
 
+<p>
+  <picture>
+    <source media="(max-width: 680px) and (prefers-reduced-motion: no-preference)" srcset="./assets/sisyphus-mobile-motion.png">
+    <source media="(max-width: 680px)" srcset="./assets/sisyphus-mobile.png">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/sisyphus-motion.png">
+    <img width="100%" src="./assets/sisyphus.png" alt="“The struggle itself towards the heights is enough to fill a man's heart. One must imagine Sisyphus happy.” — Albert Camus, The Myth of Sisyphus">
+  </picture>
+</p>
+
 <p align="center">
   <a href="https://www.linkedin.com/in/gerrymcmanus/"><img width="123" height="38" src="./assets/linkedin.png" alt="LinkedIn"></a>&nbsp;
   <a href="mailto:gerrymcmanus502@gmail.com"><img width="103" height="38" src="./assets/email.png" alt="Email"></a>
@@ -63,9 +72,13 @@
 <p>I’m training a small U-Net to spot satellite trails in synthetic images. My goal is to match trails in telescope images to match satellites to images.</p>
 <p><em>Computer vision · PyTorch</em></p>
 
-<blockquote><strong>The Shepherd principle</strong><br>Your data should stay rounded up in its own ranch.</blockquote>
+<blockquote><strong>The Shepherd principle</strong><br>Keep your data in your ranch.</blockquote>
 <h2>Currently exploring</h2>
 <p>Local LLMs, privacy-preserving AI, computer vision, ML research, and autonomous systems.</p>
 <h2>Background</h2>
 <p>Undergraduate Research Fellow at IOTrust Lab<br>Python, PyTorch, Docker, Ollama, Verilog, C#, and embedded systems.</p>
+<blockquote>
+  <p>“The struggle itself towards the heights is enough to fill a man's heart. One must imagine Sisyphus happy.”</p>
+  <p>— Albert Camus, <em>The Myth of Sisyphus</em></p>
+</blockquote>
 </details>
