@@ -1,8 +1,8 @@
 <p>
   <picture>
-    <source media="(max-width: 680px) and (prefers-reduced-motion: no-preference)" srcset="./assets/intro-mobile-motion.png">
+    <source media="(max-width: 680px) and (prefers-reduced-motion: no-preference)" srcset="./assets/intro-mobile-motion.webp">
     <source media="(max-width: 680px)" srcset="./assets/intro-mobile.webp">
-    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/intro-motion.png">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/intro-motion.webp">
     <img width="100%" src="./assets/intro.webp" alt="Hi, I’m Gerry McManus. University of Utah. I’m a Computer Engineering student researching local LLMs. I build tools that help people test, understand, and create data while keeping it all on their machine.">
   </picture>
 </p>
@@ -23,9 +23,9 @@
 
 <p>
   <a href="https://github.com/GerryMcManus/Shepherd-Starwatch"><picture>
-    <source media="(max-width: 680px) and (prefers-reduced-motion: no-preference)" srcset="./assets/watch-mobile-motion.png">
+    <source media="(max-width: 680px) and (prefers-reduced-motion: no-preference)" srcset="./assets/watch-mobile-motion.webp">
     <source media="(max-width: 680px)" srcset="./assets/watch-mobile.webp">
-    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/watch-motion.png">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/watch-motion.webp">
     <img width="100%" src="./assets/watch.webp" alt="Shepherd Star Watch. I’m training a small U-Net to spot satellite trails in synthetic images. My goal is to match trails in telescope images to match satellites to images. 3, 2, 1… Let’s jam! View repository.">
   </picture></a>
 </p>
@@ -39,10 +39,10 @@
 
 <p>
   <picture>
-    <source media="(max-width: 680px) and (prefers-reduced-motion: no-preference)" srcset="./assets/sisyphus-mobile-motion.png">
-    <source media="(max-width: 680px)" srcset="./assets/sisyphus-mobile.png">
-    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/sisyphus-motion.png">
-    <img width="100%" src="./assets/sisyphus.png" alt="“The struggle itself towards the heights is enough to fill a man's heart. One must imagine Sisyphus happy.” — Albert Camus, The Myth of Sisyphus">
+    <source media="(max-width: 680px) and (prefers-reduced-motion: no-preference)" srcset="./assets/sisyphus-mobile-motion.webp">
+    <source media="(max-width: 680px)" srcset="./assets/sisyphus-mobile.webp">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/sisyphus-motion.webp">
+    <img width="100%" src="./assets/sisyphus.webp" alt="“The struggle itself towards the heights is enough to fill a man's heart. One must imagine Sisyphus happy.” — Albert Camus, The Myth of Sisyphus">
   </picture>
 </p>
 
