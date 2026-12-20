@@ -22,7 +22,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/GerryMcManus/Shepherd-Starwatch"><picture>
+  <a href="https://github.com/GerryMcManus/shepherd-star-watch"><picture>
     <source media="(max-width: 680px) and (prefers-reduced-motion: no-preference)" srcset="./assets/watch-mobile-motion.webp">
     <source media="(max-width: 680px)" srcset="./assets/watch-mobile.webp">
     <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/watch-motion.webp">
